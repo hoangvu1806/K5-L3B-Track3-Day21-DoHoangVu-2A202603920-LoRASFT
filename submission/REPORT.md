@@ -3,7 +3,7 @@
 Nhóm: Đỗ Hoàng Vũ - 2A202603920 (cá nhân) · Máy: Colab T4 · Adapter: live, tự train
 Đường: LogiX · Model: Qwen3-0.6B
 Repo: K5-L3B-Track3-Day21-DoHoangVu-2A202603920-LoRASFT · Thành viên và đóng góp: xem `TEAM.md`
-Link adapter / GGUF: Google Drive, thư mục `lab21` (sẽ bổ sung link) · Công cụ AI đã dùng: Claude Code (đọc hiểu lab, sửa notebook Colab, xử lý lỗi OOM, hỗ trợ soạn báo cáo)
+Link adapter / GGUF: https://drive.google.com/drive/folders/1A_rIaMUZhVKNaaNU3DEi_3_anINNCsdb?usp=sharing (adapter `n21-lora` + `n21-Q4_K_M.gguf`) · Công cụ AI đã dùng: Claude Code (đọc hiểu lab, sửa notebook Colab, xử lý lỗi OOM, hỗ trợ soạn báo cáo)
 
 ## 1 · Mask audit
 Chỉ khối tool call của quyết định cuối mang loss (37/1194 token, 3.1% ở row mẫu; 3.08% trên toàn bộ dữ liệu train). Tool result không mang loss vì đó là output của database, không phải của model; train lên nó là dạy model bịa observation.
